@@ -1,4 +1,4 @@
-= Elasticsearch as backend
+# Elasticsearch as backend
 
 Elasticsearch provides a direct JSON mapping so sounds natural to store Swagger documents.
 
