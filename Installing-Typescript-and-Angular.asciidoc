@@ -1,3 +1,5 @@
+IMPORTANT: don't follow this guide since each build relies on its own Node and NPM version, doing that would lead to either an unused setup or (-g case) sharing modules leading to breaking some builds since all are maybe not compatible with all node versions.
+
 * Install TypeScript globally
 ```
 cd (app path)
