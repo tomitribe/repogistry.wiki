@@ -1,4 +1,5 @@
-
+If you don't have NodeJS installed:
+https://nodejs.org/en/download/
 
 * Install TypeScript globally
 ```
