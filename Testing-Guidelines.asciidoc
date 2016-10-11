@@ -1,0 +1,32 @@
+== Framework
+
+Tests uses TomEE embedded single runner. It means all tests will share the same container. Direct consequences are:
+
+- data needs to be restored if modified by test
+- any environment modification needs to be resetted
+- if you need to change the container configuration - and after having ensured you need - you can use another surefire execution (prefer the usage of @Category to include/exclude in surefire)
+
+The test framework itself will be JUnit 4.
+
+TIP: thanks to the tomee runner the technical test code can be put in the @Application class (Registry for us) which avoids to create helpers and is contextual to the run.
+
+Setup is already done but important points are to run with random ports and security activated.
+
+=== Backend
+
+Running backend tests (=just needing a EE stack) will rely on the TomEE embedded runner or rule if they need to be composed with other rules (to be able to sort them).
+
+See https://github.com/tomitribe/tribestream-api-registry/blob/master/tribestream-api-registry-webapp/src/test/java/org/tomitribe/tribestream/registryng/resources/ApplicationHistoryResourceTest.java for instance
+
+=== Frontend
+
+(PR not yet merged)
+The stack will basically be the same (so take care to the data cleanup for CRUD screens) adding selenium and phantomjs 2 to simulate the browser.
+
+Recommended practice is to have some waiting strategy with big enough timeout (= 1 minute for a GUI instead of the default common 2s) to ensure jenkins slowness can be tolerated if happening.
+
+A basic sample is there https://github.com/r-tt/tribestream-api-registry/blob/7ad39586aa893ffbb463edf5e75b442e41b4d0e3/tribestream-api-registry-webapp/src/test/java/org/tomitribe/tribestream/registryng/webapp/HomeTest.java
+
+For convenience WebAppTesting abstract class is provided and handles the server boot and selenium injections (@FindBy*) in the test class. Note that this class does a login by default and logout when the test ends to ensure you run on the screen you want to test but if you don't want this behavior override needsLogin() and return false.
+
+TIP: when selecting a WebElement prefer a path not absolute cause it is very instable but use if possible an id (not recommended for reusable components but ok for others), a class or a relative path from an angular component (it adds attributes you can use as reference).
