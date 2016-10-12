@@ -8,7 +8,6 @@
 
 ## Color Codes
 
-Colons can be used to align columns.
 
 | Color names       | Descriptions                        | HEX      |
 | ----------------- |:-----------------------------------:| --------:|
