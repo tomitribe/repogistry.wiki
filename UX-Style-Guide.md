@@ -63,6 +63,7 @@ Pictures go here
 ***
 
 # Tables
+Insert Picture here
 
 | Elements          | Top Padding| Bottom Padding |  Left Padding  |  Right Padding |   Width | Height |
 | ----------------- |:----------:| --------:| --------:| --------:| --------:|--------:|
@@ -70,11 +71,11 @@ Pictures go here
 | (2) Bottom grey bar- top/bottom of dropdown     | 13px      | 13px   | 0px  |    0px    | NA   |    NA  |
 | (3) + icon   |       10px     |     10px     |     10px     |   10px        |  15px       |      15px    |
 |(4) Grey bar   |             |          |      |           |    920    |  45px       |
-|(5)dropdown/text box      |     12px       |   12px        |  30px     |   30px        |    H3     |     H3     |
-| (6) column padding  |    10px        |    10px      |   20px     |      20px     |   90      |    30      |
-| (7) Filled in text (H4) |      10px      |     10px     |   20px    |       30px    |    70     |  30        |
-| (8) row height |      10px      |     10px     |   20px    |       30px    |    70     |  30        |
-| (9) trash icon  |      10px      |     10px     |   20px    |       30px    |    70     |  30        |
+|(5)dropdown/text box      |     13px       |   13px        |  0     |   20px        | 250px     |     35     |
+| (6) column padding  |    0        |    0      |   0     |      20px     |   0      |    0      |
+| (7) Filled in text (H4) |     20px      |     20px     |   0    |       20px    |   0     |  H4        |
+| (8) row height |      0      |     0     |   0    |       0    |    0     |  50        |
+| (9) trash icon  |      10px      |     10px     |   10px    |       10px    |    20px     |  20px       |
 
 
 
