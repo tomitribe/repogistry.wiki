@@ -1,3 +1,15 @@
+# Navigation
+
+| Elements          | Top Padding| Bottom Padding |  Left Padding  |  Right Padding |   Width | Height |
+| ----------------- |:----------:| --------:| --------:| --------:| --------:|--------:|
+| Tomitribe Orange  | Used mostly for active links/text   | #E87225  |
+| Black             | Top right nav bar                   | #2b2c2d  |
+| Medium grey       | Main text color                     | #464748  |
+| Grey              |                                     | #9e9e9e  |
+| Light grey        |                                     | #f0f0f0  |
+
+
+
 # **H1 20px / Montserrat Strong / HEX#464748**
 ## **H2 15px / Montserrat Strong / HEX#464748**
 ### **H3 11px / Montserrat Strong / HEX#464748**
