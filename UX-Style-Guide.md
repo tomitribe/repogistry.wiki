@@ -16,3 +16,14 @@
 | Medium grey       | Main text color                     | #464748  |
 | Grey              |                                     | #9e9e9e  |
 | Light grey        |                                     | #f0f0f0  |
+***
+
+
+## Save button
+
+| Positions       | Descriptions                                                                 | HEX      |
+| --------- |:----------------------------------------------------------------------------------:| --------:|
+| inactive  | How the button will look when not interacted with.(HEX #e87225), H3 (White)        | Pic      |
+| rollover  | Color change when rolled over (HEX #ee8e4f), H3 (White)                            | Pic      |
+| focussed  | How the button will look when its is click on. 1px Stroke color (HEX #e87225),H3   | Pic      |
+| disabled  | How the button will look when the action is not available. (HEX #ee8e4f),H3 (White)| Pic      |
