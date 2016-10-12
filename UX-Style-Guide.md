@@ -6,7 +6,7 @@
 ***
 
 
-## Color Codes
+# Color Codes
 
 
 | Color names       | Descriptions                        | HEX      |
@@ -18,7 +18,7 @@
 | Light grey        |                                     | #f0f0f0  |
 ***
 
-
+#Buttons
 ## Save button
 
 | Positions       | Descriptions                                                                 | HEX      |
