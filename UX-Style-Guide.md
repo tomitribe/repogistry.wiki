@@ -66,10 +66,10 @@ Pictures go here
 
 | Elements          | Top Padding| Bottom Padding |  Left Padding  |  Right Padding |   Width | Height |
 | ----------------- |:----------:| --------:| --------:| --------:| --------:|--------:|
-| (1) Title (H2) -top of grey bar        |   40px         |     30px     |  30px      |    NA       |   H2      |     50     |
-| (2) Bottom grey bar- top/bottom of dropdown     |  20px      | 20px   | 20px  |    20px    |      85px   |    14 px   |
-| (3) + icon   |            |          |          |           |  NA       |      NA    |
-|(4) Grey bar   |            |          |    |           |      NA   |        NA  |
+| (1) Title (H2) -top of grey bar        |   40px         |     30px     |  30px  |    10px |   10px  |     H2 |
+| (2) Bottom grey bar- top/bottom of dropdown     | 13px      | 13px   | 0px  |    0px    | NA   |    NA  |
+| (3) + icon   |       10px     |     10px     |     10px     |   10px        |  15px       |      15px    |
+|(4) Grey bar   |             |          |      |           |    920    |  45px       |
 |(5)dropdown/text box      |     12px       |   12px        |  30px     |   30px        |    H3     |     H3     |
 | (6) column padding  |    10px        |    10px      |   20px     |      20px     |   90      |    30      |
 | (7) Filled in text (H4) |      10px      |     10px     |   20px    |       30px    |    70     |  30        |
