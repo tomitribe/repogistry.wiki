@@ -27,3 +27,16 @@
 | rollover  | Color change when rolled over (HEX #ee8e4f), H3 (White)                            | Pic      |
 | focussed  | How the button will look when its is click on. 1px Stroke color (HEX #e87225),H3   | Pic      |
 | disabled  | How the button will look when the action is not available. (HEX #ee8e4f),H3 (White)| Pic      |
+
+## Action button
+(all buttons height 30 px. Width will vary) 
+
+| Positions | Descriptions                                                                       | Button   |
+| --------- |:----------------------------------------------------------------------------------:| --------:|
+| inactive  | How the button will look when not interacted with.Stroke (HEX#34383c) text H3      | Pic      |
+| rollover  | Color change when rolled over (HEX#ee8e4f) text H3(white)                          | Pic      |
+| focussed  | How the button will look when its is click on. 1px Stroke color HEX#e87225, H3     | Pic      |
+| disabled  | How the button will look when the action is not available. HEX #ee8e4f,H3 (White)  | Pic      |
+
+
+
