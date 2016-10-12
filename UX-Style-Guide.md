@@ -19,7 +19,7 @@
 ***
 
 #Buttons
-## Save button
+### Save button
 (all buttons height 30 px. Width will vary.) 
 
 | Positions       | Descriptions                                                                 | HEX      |
@@ -29,7 +29,7 @@
 | focussed  | How the button will look when its is click on. 1px Stroke color (HEX #e87225),H3   | Pic      |
 | disabled  | How the button will look when the action is not available. (HEX #ee8e4f),H3 (White)| Pic      |
 
-## Action button
+### Action button
 (all buttons height 30 px. Width will vary) 
 
 | Positions | Descriptions                                                                       | Button   |
