@@ -20,6 +20,7 @@
 
 #Buttons
 ## Save button
+(all buttons height 30 px. Width will vary.) 
 
 | Positions       | Descriptions                                                                 | HEX      |
 | --------- |:----------------------------------------------------------------------------------:| --------:|
