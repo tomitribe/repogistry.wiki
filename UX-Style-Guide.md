@@ -2,11 +2,13 @@
 
 | Elements          | Top Padding| Bottom Padding |  Left Padding  |  Right Padding |   Width | Height |
 | ----------------- |:----------:| --------:| --------:| --------:| --------:|--------:|
-| Tomitribe Orange  | Used mostly for active links/text   | #E87225  |
-| Black             | Top right nav bar                   | #2b2c2d  |
-| Medium grey       | Main text color                     | #464748  |
-| Grey              |                                     | #9e9e9e  |
-| Light grey        |                                     | #f0f0f0  |
+| iii logo         |            |          |        |           |   60      |     50     |
+| Product name     |  20px      | 20px   | 20px  |    20px    |      85px   |    14 px   |
+| Search bar (NA)  |            |          |          |           |  NA       |      NA    |
+| Drop down menu   |            |          |    |           |      NA   |        NA  |
+| bread crumb      |     12px       |   12px        |  30px     |   30px        |    H3     |     H3     |
+| Action Button    |    10px        |    10px      |   20px     |      20px     |   90      |    30      |
+| Save Button      |      10px      |     10px     |   20px    |       30px    |    70     |  30        |
 
 
 
