@@ -10,10 +10,10 @@
 
 Colons can be used to align columns.
 
-| Color names   | Descriptions  | HEX      |
-| ------------- |:-------------:| --------:|
-| col 3 is      | right-aligned                 | $1600    |
-| col 2 is      | centered                      |   $12    |
-| zebra stripes | are neat                      |    $1    |
-| zebra stripes | are neat                      |    $1    |
-| zebra stripes | are neat                      |    $1    |
+| Color names       | Descriptions                        | HEX      |
+| ----------------- |:-----------------------------------:| --------:|
+| Tomitribe Orange  | Used mostly for active links/text   | $1600    |
+| Black             | Top right nav bar                   |   $12    |
+| Medium grey       | Main text color                     |    $1    |
+| Grey              |                                     |    $1    |
+| Light grey        |                                     |    $1    |
