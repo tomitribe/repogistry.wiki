@@ -12,8 +12,8 @@ Colons can be used to align columns.
 
 | Color names       | Descriptions                        | HEX      |
 | ----------------- |:-----------------------------------:| --------:|
-| Tomitribe Orange  | Used mostly for active links/text   | $1600    |
-| Black             | Top right nav bar                   |   $12    |
-| Medium grey       | Main text color                     |    $1    |
-| Grey              |                                     |    $1    |
-| Light grey        |                                     |    $1    |
+| Tomitribe Orange  | Used mostly for active links/text   | #E87225  |
+| Black             | Top right nav bar                   | #2b2c2d  |
+| Medium grey       | Main text color                     | #464748  |
+| Grey              |                                     | #9e9e9e  |
+| Light grey        |                                     | #f0f0f0  |
