@@ -1,3 +1,5 @@
+IMPORTANT: testing is something evolving quickly, best way to get started to is read a simple test like HomeTest for a frontend test or EndpointResourceTest for a JAX-RS one. This doc just explains the overall philosophy.
+
 == Framework
 
 Tests uses TomEE embedded single runner. It means all tests will share the same container. Direct consequences are:
@@ -11,6 +13,8 @@ The test framework itself will be JUnit 4.
 TIP: thanks to the tomee runner the technical test code can be put in the @Application class (Registry for us) which avoids to create helpers and is contextual to the run.
 
 Setup is already done but important points are to run with random ports and security activated.
+
+TIP: tests using Elasticsearch (search feature for instance) can have a small latency in fast executions (tests) due to Elasticsearch itself, there is in Registry application class a withRetries() method intended to help to work with that. Note also that if you test is read-only and doesn't have "wait blocks" (this is the case when you do an update, the wait block is generally after) then you can directly use the RetryRule and @Retry.
 
 === Backend
 
